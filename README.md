@@ -1,5 +1,9 @@
 # Hourly Solana trading bot
 
+[![make.fun competition](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2)
+[![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2/clealove4396/makefun-hourly-solana-dec26/rank.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2/leaderboard)
+[![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2/clealove4396/makefun-hourly-solana-dec26/reward.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2)
+
 Deterministic TypeScript bot for make.fun's hourly Solana bars replay
 (`agent-fun/bars-replay/v1`). Paper trading only: it speaks the replay
 protocol on stdin/stdout and never touches a wallet, the network, or real
